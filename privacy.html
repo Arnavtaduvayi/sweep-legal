@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Sweep: Photo &amp; Storage Cleaner</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6b6b70;
+    --rule: #e2e2e5;
+    --accent: #0a5fd6;
+    --card: #f6f6f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121214;
+      --fg: #ededf0;
+      --muted: #9a9aa1;
+      --rule: #2c2c31;
+      --accent: #6da8ff;
+      --card: #1c1c20;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 6rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -0.02em; }
+  h2 { font-size: 1.2rem; margin: 2.5rem 0 .6rem; letter-spacing: -0.01em; }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+  p, li { color: var(--fg); }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  .lede {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin: 0 0 2rem;
+  }
+  .lede p { margin: 0; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .55rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 600; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: .9em;
+    background: var(--card);
+    padding: .1em .35em;
+    border-radius: 4px;
+  }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .875rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Sweep: Photo &amp; Storage Cleaner &middot; Last updated 3 August 2026</p>
+
+  <div class="lede">
+    <p><strong>Sweep analyses your media on your device. Nothing about your photos or videos leaves your iPhone.</strong> There is no Sweep account, no sign-up, no cloud sync, and no server that Sweep uploads anything to.</p>
+  </div>
+
+  <p>This policy explains what Sweep (&ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) does and does not do with your information. It applies to the Sweep iOS app published by <strong>Arnav Taduvayi</strong>.</p>
+
+  <h2>1. Information we collect</h2>
+
+  <p><strong>We do not collect any personal information.</strong> Sweep has no networking layer, no third-party analytics, and no advertising SDKs. It cannot transmit your data because it has no means of doing so.</p>
+
+  <p>The app does <em>process</em> the following on your device, and stores some of it locally so it does not have to rescan your library on every launch:</p>
+
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Data</th><th>Where it is analysed</th><th>Where it is stored</th><th>Where it is sent</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Photos and videos</td><td>On your device</td><td>Not stored by Sweep</td><td><strong>Nowhere</strong></td></tr>
+      <tr><td>Media metadata (size, date, type, dimensions, filename)</td><td>On your device</td><td>A local database inside the app&rsquo;s own storage</td><td><strong>Nowhere</strong></td></tr>
+      <tr><td>Thumbnails</td><td>On your device</td><td>The system image cache in memory only &mdash; never written to disk by Sweep</td><td><strong>Nowhere</strong></td></tr>
+      <tr><td>Content signals (an image fingerprint, focus, exposure, contrast, how much of a frame is text)</td><td>On your device</td><td>The same local database</td><td><strong>Nowhere</strong></td></tr>
+      <tr><td>App preferences and settings</td><td>On your device</td><td>iOS app preferences storage</td><td><strong>Nowhere</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>What content analysis looks at, and what it does not</h3>
+
+  <p>To find near-identical shots, duplicates, blurred frames and photos of documents, Sweep examines the images themselves &mdash; entirely on your iPhone, inside the app&rsquo;s own process. It measures how much fine detail a frame has, how bright it is, how much its brightness varies, how much of the frame is covered by text, and computes a short numeric fingerprint used to tell two shots of the same subject apart from two different shots.</p>
+
+  <p><strong>Sweep never measures faces, identity, age, gender, ethnicity, expressions, attractiveness, nudity, or who appears in a photograph.</strong> It does not run face detection or face recognition, and no such signal is used to suggest that a photo be deleted.</p>
+
+  <p>Detecting photos of receipts and documents requires knowing whether a frame <em>contains</em> text. Sweep uses Apple&rsquo;s on-device Vision framework and reads back only the rectangles the text occupies and how confident the system was. It never requests the words themselves.</p>
+
+  <h2>2. How your information is used</h2>
+
+  <p>The locally stored information described above is used for one purpose: to show you what is consuming storage on your device and to let you decide what to remove. It is not used for profiling, advertising, or any purpose unrelated to the app&rsquo;s function.</p>
+
+  <h2>3. Information we share</h2>
+
+  <p><strong>We share nothing, because we receive nothing.</strong> Sweep contains no third-party SDKs and makes no network requests with your data. We do not sell, rent, or trade personal information, and there is no personal information in our possession to sell.</p>
+
+  <h2>4. Permissions</h2>
+
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Permission</th><th>Requested when</th><th>If you decline</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Photo library (read and write)</td><td>The first time you start a scan</td><td>Sweep has nothing to analyse; the rest of the app still works</td></tr>
+      <tr><td>Notifications</td><td>Only if you turn on reminders</td><td>No reminders; nothing else changes</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Sweep asks for no other permission. It supports <strong>Limited Photo Library</strong> access: if you grant access to a subset of your library, Sweep works within that subset and says so, rather than repeatedly asking for full access.</p>
+
+  <p>Write access to your photo library exists so that deletions you confirm can be carried out. Deletions are routed through iOS to <em>Recently Deleted</em>, where the system retains them for 30 days before permanent removal.</p>
+
+  <h2>5. Subscriptions and payments</h2>
+
+  <p>Sweep Pro is sold as an auto-renewing subscription through the Apple App Store. Purchases are processed entirely by Apple. <strong>Sweep never sees, receives, or stores your name, payment card, billing address, or Apple Account credentials.</strong> The app receives only a signed receipt from Apple indicating whether an active subscription exists, which it uses to unlock Pro features on your device.</p>
+
+  <p>Apple&rsquo;s handling of your purchase is governed by Apple&rsquo;s own privacy policy, available at <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
+
+  <h2>6. Tracking</h2>
+
+  <p>Sweep does not track you. It does not build a profile of you, does not link your activity to data from other apps or websites, and does not participate in cross-app tracking. It therefore does not present an App Tracking Transparency prompt.</p>
+
+  <h2>7. Data retention and deletion</h2>
+
+  <p>All data described in this policy is retained on your device only, for as long as the app is installed.</p>
+
+  <ul>
+    <li><strong>Deleting Sweep removes everything it stored.</strong> Nothing remains on a server, because there is no server.</li>
+    <li>If you revoke photo library access, Sweep discards its entire local index the next time it runs.</li>
+    <li>The local index is excluded from device and iCloud backups, so it does not consume your iCloud storage.</li>
+  </ul>
+
+  <p>Because we hold no personal data about you, requests to access, correct, export, or erase personal data &mdash; such as those under the GDPR or CCPA &mdash; can be satisfied entirely on your device by deleting the app. If you would like written confirmation of this, contact us at the address below.</p>
+
+  <h2>8. Children</h2>
+
+  <p>Sweep is not directed at children under 13, and we do not knowingly collect any information from anyone, of any age.</p>
+
+  <h2>9. Changes to this policy</h2>
+
+  <p>If this policy changes, the revised version will be posted at this address with an updated date at the top. Material changes affecting how your information is handled will be described in the app&rsquo;s release notes.</p>
+
+  <h2>10. Contact</h2>
+
+  <p>Questions about this policy or about privacy in Sweep:</p>
+
+  <p><strong>Arnav Taduvayi</strong><br>
+  <a href="mailto:arnavt9999@gmail.com">arnavt9999@gmail.com</a></p>
+
+  <hr>
+
+  <footer>
+    <p><a href="./index.html">Sweep</a> &middot; <a href="./terms.html">Terms of Use</a> &middot; Privacy Policy</p>
+  </footer>
+
+</main>
+</body>
+</html>
